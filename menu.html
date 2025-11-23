@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Nyama Choma Grill</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-fire"></i>
+                    <h1>Nyama <span>Choma</span> Grill</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html" class="active">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="btn btn-outline" id="cart-toggle">
+                        <i class="fas fa-shopping-cart"></i>
+                        Cart <span id="cart-count">0</span>
+                    </button>
+                    <button class="btn btn-primary">
+                        <i class="fas fa-user"></i>
+                        Sign In
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Hero -->
+    <section class="menu-hero">
+        <div class="container">
+            <h1>Our Complete Menu</h1>
+            <p>Discover the rich flavors of Kenyan cuisine</p>
+        </div>
+    </section>
+
+    <!-- Order Type Selection -->
+    <section class="order-section">
+        <div class="container">
+            <div class="order-type">
+                <div class="order-option">
+                    <input type="radio" id="dine-in" name="order-type" checked>
+                    <label for="dine-in"><i class="fas fa-utensils"></i> Dine In</label>
+                </div>
+                <div class="order-option">
+                    <input type="radio" id="takeaway" name="order-type">
+                    <label for="takeaway"><i class="fas fa-box"></i> Takeaway</label>
+                </div>
+                <div class="order-option">
+                    <input type="radio" id="delivery" name="order-type">
+                    <label for="delivery"><i class="fas fa-motorcycle"></i> Delivery</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <div class="container">
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <div class="category-tab active" data-category="all">All</div>
+                <div class="category-tab" data-category="nyama-choma">Nyama Choma</div>
+                <div class="category-tab" data-category="main-courses">Main Courses</div>
+                <div class="category-tab" data-category="stews">Stews & Curries</div>
+                <div class="category-tab" data-category="vegetarian">Vegetarian</div>
+                <div class="category-tab" data-category="sides">Sides</div>
+                <div class="category-tab" data-category="drinks">Drinks</div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Nyama Choma Category -->
+                <div class="menu-item" data-category="nyama-choma">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Beef Nyama Choma</h3>
+                            <div class="item-price">$18.99</div>
+                        </div>
+                        <p class="item-description">Tender beef ribs grilled to perfection, served with kachumbari salad</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(128)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="1" data-name="Beef Nyama Choma" data-price="18.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="nyama-choma">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Goat Meat Choma</h3>
+                            <div class="item-price">$16.99</div>
+                        </div>
+                        <p class="item-description">Succulent goat meat marinated in traditional spices and grilled</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(95)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="2" data-name="Goat Meat Choma" data-price="16.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="main-courses">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1442&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Beef Pilau</h3>
+                            <div class="item-price">$14.99</div>
+                        </div>
+                        <p class="item-description">Fragrant rice cooked with beef, pilau spices, and vegetables</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(76)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="3" data-name="Beef Pilau" data-price="14.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main-courses">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Chicken Biryani</h3>
+                            <div class="item-price">$15.99</div>
+                        </div>
+                        <p class="item-description">Aromatic basmati rice with spiced chicken and herbs</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(142)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="4" data-name="Chicken Biryani" data-price="15.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stews & Curries -->
+                <div class="menu-item" data-category="stews">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Beef Stew</h3>
+                            <div class="item-price">$13.99</div>
+                        </div>
+                        <p class="item-description">Tender beef slow-cooked in rich tomato and onion gravy</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(203)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="5" data-name="Beef Stew" data-price="13.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vegetarian -->
+                <div class="menu-item" data-category="vegetarian">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1570197788417-0e82375c9371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Ugali & Sukuma Wiki</h3>
+                            <div class="item-price">$12.99</div>
+                        </div>
+                        <p class="item-description">Maize meal served with sautéed collard greens</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(64)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="6" data-name="Ugali & Sukuma Wiki" data-price="12.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sides -->
+                <div class="menu-item" data-category="sides">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Kachumbari</h3>
+                            <div class="item-price">$4.99</div>
+                        </div>
+                        <p class="item-description">Fresh tomato and onion salad with cilantro and lime</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(89)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="7" data-name="Kachumbari" data-price="4.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80')"></div>
+                    <div class="item-content">
+                        <div class="item-header">
+                            <h3 class="item-title">Dawa</h3>
+                            <div class="item-price">$6.99</div>
+                        </div>
+                        <p class="item-description">Traditional Kenyan cocktail with vodka, honey, and lime</p>
+                        <div class="item-footer">
+                            <div class="item-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(156)</span>
+                            </div>
+                            <button class="add-to-cart" data-id="8" data-name="Dawa" data-price="6.99">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Nyama Choma Grill</h3>
+                    <p>Experience the authentic taste of Kenya with our traditional dishes and warm hospitality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Nairobi Street, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@nyamachomagrill.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Friday: 10am - 10pm</li>
+                        <li>Saturday: 10am - 11pm</li>
+                        <li>Sunday: 12pm - 9pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Nyama Choma Grill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
